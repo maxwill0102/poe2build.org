@@ -1,0 +1,17 @@
+{
+  "patch": "1.0.1",
+  "checked": "2026-12-23",
+  "sources": {
+    "maxroll": { "type": "letter", "date": "2026-12-23" },
+    "outputlag": { "type": "rank", "date": "2026-12-16" },
+    "metaroad": { "type": "letter", "date": "2026-12-12" }
+  },
+  "builds": [
+    { "name": "Poisonburst Arrow Acolyte of Chayula", "ratings": { "maxroll": "S", "outputlag": 4, "metaroad": "S" } },
+    { "name": "Gas Arrow Concoction Pathfinder", "ratings": { "metaroad": "S" } },
+    { "name": "Crossbow Tactician", "ratings": { "maxroll": "B", "outputlag": 1, "metaroad": "S" } },
+    { "name": "Boneshatter Titan", "ratings": { "maxroll": "S", "outputlag": 7, "metaroad": "A" } },
+    { "name": "Freezing Trap Infiltrator", "ratings": { "maxroll": "B" } },
+    { "name": "Galvanic Rounds Deadeye", "ratings": {} }
+  ]
+}
